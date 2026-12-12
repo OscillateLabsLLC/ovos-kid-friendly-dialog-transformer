@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.2](https://github.com/OscillateLabsLLC/ovos-kid-friendly-dialog-transformer/compare/ovos-kid-friendly-dialog-transformer-v1.1.1...ovos-kid-friendly-dialog-transformer-v1.1.2) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** require Python 3.11 and bump filelock to 4.x ([c0c980a](https://github.com/OscillateLabsLLC/ovos-kid-friendly-dialog-transformer/commit/c0c980a4fad119d38fabf02985300a711583555e))
+* **deps:** require Python 3.11 and bump filelock to 4.x (CVE fixes) ([a59ecc7](https://github.com/OscillateLabsLLC/ovos-kid-friendly-dialog-transformer/commit/a59ecc73bc99a26551c60f71435e99954e6ef20a))
+
 ## [1.1.1](https://github.com/OscillateLabsLLC/ovos-kid-friendly-dialog-transformer/compare/ovos-kid-friendly-dialog-transformer-v1.1.0...ovos-kid-friendly-dialog-transformer-v1.1.1) (2026-11-04)
 
 
